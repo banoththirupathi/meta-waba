@@ -1,0 +1,22 @@
+{
+  "name": "whatsapp-embedded-signup-webhook",
+  "version": "1.0.0",
+  "description": "Express webhook for WhatsApp Embedded Signup verification and onboarding payload handling",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "express",
+    "whatsapp",
+    "webhook",
+    "meta",
+    "embedded-signup"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
+
